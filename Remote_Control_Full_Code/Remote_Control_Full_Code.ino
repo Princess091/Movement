@@ -2,15 +2,15 @@
 
 IBusBM ibus;
 
-const int D1_RPWM = 5;
-const int D1_LPWM = 6;
-const int D1_REN  = 7;
-const int D1_LEN  = 8;
+const int D1_REN  = 5;
+const int D1_LEN  = 6;
+const int D1_RPWM = 7;
+const int D1_LPWM = 8;
 
-const int D2_RPWM = 9;
-const int D2_LPWM = 10;
-const int D2_REN  = 11;
-const int D2_LEN  = 12;
+const int D2_REN  = 9;
+const int D2_LEN  = 10;
+const int D2_RPWM = 11;
+const int D2_LPWM = 12;
 
 
 void setup(){
